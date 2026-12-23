@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "com.livetranslator.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AbstractContainerScreenAccessor",
+		"ClientLanguageMixin",
+		"GuiGraphicsExtractorMixin",
+		"MultiLineEditBoxAccessor",
+		"TranslatableContentsMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

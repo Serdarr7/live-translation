@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "livetranslator",
+	"version": "${version}",
+	"name": "Live Translation",
+	"description": "In-game translation tool for creating Minecraft language resource packs in any language, with live preview, UI picking, multi-language references, and a searchable browser.",
+	"authors": [
+		"Serdar7"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/live-translation",
+		"sources": "https://github.com/Serdarr7/live-translation",
+		"issues": "https://github.com/Serdarr7/live-translation/issues"
+	},
+	"license": "LGPL-3.0-or-later",
+	"icon": "assets/livetranslator/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.livetranslator.client.LiveTranslatorClient"
+		],
+		"modmenu": [
+			"com.livetranslator.client.compat.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		{
+			"config": "livetranslator.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
